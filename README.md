@@ -1,0 +1,3 @@
+# Snapfield
+
+Snapfield is an image-search app: you type a topic, press Search, and it will show a responsive grid of matching images (search behaviour arrives in Part 2). I put the search box and quick-pick chips in a left sidebar instead of a centred hero, so the results get the full width of the screen and the controls stay in one predictable place. I chose a teal and amber palette that switches to dark mode automatically with the system setting, so the app is comfortable to use at night without the user needing to find a toggle. The header is sticky so the app name and context stay visible while scrolling through a long page of results.
